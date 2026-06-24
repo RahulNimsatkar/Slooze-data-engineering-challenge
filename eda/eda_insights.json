@@ -1,0 +1,163 @@
+{
+  "dataset_overview": {
+    "total_records": 923,
+    "total_categories": 4,
+    "total_keywords": 20,
+    "total_suppliers": 454,
+    "total_provinces": 19,
+    "date_crawled": "2026-06-24"
+  },
+  "price_stats": {
+    "min_inr": 0.32,
+    "max_inr": 248412500.0,
+    "mean_inr": 1732840.6076252726,
+    "median_inr": 321.05499999999995,
+    "std_inr": 10966567.842770305,
+    "q25_inr": 103.435,
+    "q75_inr": 151135.0,
+    "records_with_price": 918
+  },
+  "category_summary": {
+    "Industrial Machinery": {
+      "listings": 219,
+      "avg_price_inr": 6714081.140737327,
+      "median_price_inr": 2212750.0,
+      "min_price_inr": 45.93,
+      "max_price_inr": 248412500.0,
+      "avg_moq": 2.3835616438356166,
+      "total_min_deal_value_inr": 1458218408.75,
+      "audited_pct": 96.34703196347031,
+      "avg_rating": 4.821782178217822
+    },
+    "Electronics & Components": {
+      "listings": 225,
+      "avg_price_inr": 594721.7029910714,
+      "median_price_inr": 417.5,
+      "min_price_inr": 16.07,
+      "max_price_inr": 50254141.0,
+      "avg_moq": 138.88888888888889,
+      "total_min_deal_value_inr": 150445701.64,
+      "audited_pct": 97.77777777777777,
+      "avg_rating": 4.728289473684211
+    },
+    "Textiles & Garments": {
+      "listings": 228,
+      "avg_price_inr": 435.07246696035236,
+      "median_price_inr": 233.8,
+      "min_price_inr": 4.59,
+      "max_price_inr": 6984.78,
+      "avg_moq": 1669.1052631578948,
+      "total_min_deal_value_inr": 52772843.199999996,
+      "audited_pct": 96.9298245614035,
+      "avg_rating": 4.75
+    },
+    "Packaging Materials": {
+      "listings": 251,
+      "avg_price_inr": 1902.5893600000002,
+      "median_price_inr": 43.86,
+      "min_price_inr": 0.32,
+      "max_price_inr": 83500.0,
+      "avg_moq": 9459.450199203187,
+      "total_min_deal_value_inr": 25223997.59,
+      "audited_pct": 98.00796812749005,
+      "avg_rating": 4.829530201342282
+    }
+  },
+  "top_provinces": {
+    "Guangdong": 313,
+    "Zhejiang": 134,
+    "Shandong": 123,
+    "Jiangsu": 120,
+    "Hebei": 47,
+    "Fujian": 35,
+    "Shanghai": 30,
+    "Anhui": 25,
+    "Hubei": 19,
+    "Tianjin": 14
+  },
+  "verification_breakdown": {
+    "audited_count": 898,
+    "audited_pct": 97.29144095341279,
+    "member_tiers": {
+      "Diamond Member": 784,
+      "Gold Member": 139
+    }
+  },
+  "correlations": {
+    "price_vs_moq": -0.01169286345709477,
+    "price_vs_rating": -0.009973098912746028,
+    "price_vs_name_length": -0.02874154839405042,
+    "min_deal_value_vs_price": 0.999062671074448,
+    "min_deal_value_vs_moq": -0.0001302330033467749
+  },
+  "supplier_tags": {
+    "On-time Delivery": 179,
+    "Fast Delivery": 162,
+    "Fast Dispatch": 161,
+    "Quick Response": 13,
+    "Speedy Service": 7,
+    "Immediate Response": 5,
+    "Awesome Customer Service": 5,
+    "Helpful Service": 4,
+    "Great Service": 4,
+    "Amazing Service": 4
+  },
+  "top_keywords": {
+    "custom": 152,
+    "paper": 148,
+    "cotton": 146,
+    "cnc": 121,
+    "fabric": 117,
+    "battery": 110,
+    "packaging": 104,
+    "film": 102,
+    "kraft": 99,
+    "led": 97,
+    "wrap": 93,
+    "stretch": 91,
+    "power": 86,
+    "strip": 71,
+    "welding": 70,
+    "hydraulic": 69,
+    "supply": 66,
+    "towel": 66,
+    "milling": 65,
+    "lithium": 65
+  },
+  "data_quality": {
+    "missing_prices": 5,
+    "missing_ratings": 343,
+    "missing_provinces": 0,
+    "duplicate_product_ids": 9,
+    "duplicate_product_names": 10,
+    "duplicate_id_rate_pct": 0.9750812567713976,
+    "duplicate_name_rate_pct": 1.0834236186348862,
+    "avg_name_length": 88.58504875406284,
+    "image_coverage_pct": 100.0,
+    "video_coverage_pct": 89.27410617551462
+  },
+  "supplier_concentration": {
+    "top_suppliers": {
+      "Shenzhen Chengsuchuang Technology Co., Ltd.": 30,
+      "Chibi Xiangyuan Special Fabric Co., Ltd.": 15,
+      "Finest Printed Circuit Board Ltd.": 13,
+      "Foshan Shunde Aocheng Textile Co., Ltd.": 12,
+      "Guangzhou SIRUIER Green Packaging Technology Co., Ltd.": 10,
+      "Glite Electronics Co., Ltd.": 9,
+      "Ps Electronics Co., Ltd": 9,
+      "Kazuo Beiyin Paper and Plastic Packing Co., Ltd.": 8,
+      "Ningbo Blin Machinery Co., Ltd.": 8,
+      "Zhejiang Huajin Welding Machine Equipment Co., Ltd.": 8
+    },
+    "hhi_index": 48.77166993963112,
+    "concentration_level": "Low",
+    "top_10_supplier_share_pct": 13.217768147345613
+  },
+  "min_deal_value": {
+    "total_inr": 1686660951.1799998,
+    "total_billion_inr": 1.68666095118,
+    "mean_per_listing_inr": 1839324.919498364,
+    "top_category": "Industrial Machinery",
+    "top_category_value_inr": 1458218408.75
+  }
+}
